@@ -1,0 +1,251 @@
+:root {
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #122a3a;
+  background: #f3f8fa;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-optical-sizing: auto;
+  font-weight: 400;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.page-shell {
+  width: min(1120px, calc(100% - 48px));
+  margin: 0 auto;
+}
+
+.topbar {
+  display: flex;
+  min-height: 84px;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #dce8ed;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: #123247;
+  font-size: 1.12rem;
+  font-weight: 750;
+  letter-spacing: -0.03em;
+}
+
+.brand-mark {
+  display: grid;
+  width: 34px;
+  height: 34px;
+  place-items: center;
+  border-radius: 11px;
+  background: #087f82;
+  color: white;
+  font-size: 1rem;
+}
+
+.prototype-label,
+.eyebrow {
+  color: #087f82;
+  font-size: 0.72rem;
+  font-weight: 750;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.prototype-label {
+  padding: 8px 12px;
+  border: 1px solid #cde5e5;
+  border-radius: 999px;
+  letter-spacing: 0.04em;
+  text-transform: none;
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.3fr) minmax(280px, 0.7fr);
+  gap: 64px;
+  align-items: center;
+  padding: 82px 0 86px;
+}
+
+.hero-copy {
+  max-width: 650px;
+}
+
+.hero h1 {
+  max-width: 650px;
+  margin: 18px 0;
+  color: #102c40;
+  font-size: clamp(2.6rem, 6vw, 4.65rem);
+  font-weight: 720;
+  letter-spacing: -0.065em;
+  line-height: 1.04;
+}
+
+.intro {
+  max-width: 570px;
+  color: #536a79;
+  font-size: 1.1rem;
+  line-height: 1.75;
+}
+
+.safety-note {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 10px 13px;
+  border-left: 3px solid #20a6a0;
+  background: #e8f5f4;
+  color: #315965;
+  font-size: 0.84rem;
+  line-height: 1.5;
+}
+
+.status-card {
+  padding: 28px;
+  border: 1px solid #e0eaee;
+  border-radius: 18px;
+  background: white;
+  box-shadow: 0 18px 48px rgb(22 61 78 / 8%);
+}
+
+.status-card h2 {
+  margin: 12px 0 22px;
+  color: #123247;
+  font-size: 1.28rem;
+  letter-spacing: -0.025em;
+}
+
+.service-row {
+  display: flex;
+  min-height: 48px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  border-top: 1px solid #edf2f4;
+  color: #365364;
+  font-size: 0.92rem;
+}
+
+.status-pill {
+  padding: 5px 9px;
+  border-radius: 999px;
+  background: #eef2f4;
+  color: #5b6d78;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.status-online {
+  background: #e5f5ee;
+  color: #1d7652;
+}
+
+.status-unavailable {
+  background: #fff0ec;
+  color: #a64c38;
+}
+
+.status-caption {
+  margin: 18px 0 0;
+  color: #71838d;
+  font-size: 0.8rem;
+  line-height: 1.6;
+}
+
+.foundation {
+  padding: 36px 0 72px;
+  border-top: 1px solid #dce8ed;
+}
+
+.foundation h2 {
+  max-width: 570px;
+  margin: 12px 0 28px;
+  color: #123247;
+  font-size: clamp(1.7rem, 3vw, 2.3rem);
+  letter-spacing: -0.045em;
+  line-height: 1.2;
+}
+
+.foundation-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.foundation-grid article {
+  min-height: 164px;
+  padding: 22px;
+  border: 1px solid #e0eaee;
+  border-radius: 14px;
+  background: white;
+}
+
+.card-number {
+  color: #078286;
+  font-size: 0.75rem;
+  font-weight: 750;
+}
+
+.foundation-grid h3 {
+  margin: 14px 0 8px;
+  color: #18384b;
+  font-size: 1rem;
+}
+
+.foundation-grid p {
+  margin: 0;
+  color: #627885;
+  font-size: 0.88rem;
+  line-height: 1.65;
+}
+
+@media (max-width: 760px) {
+  .page-shell {
+    width: min(100% - 36px, 560px);
+  }
+
+  .hero {
+    grid-template-columns: 1fr;
+    gap: 34px;
+    padding: 58px 0 64px;
+  }
+
+  .foundation-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .foundation-grid article {
+    min-height: auto;
+  }
+}
+
+@media (max-width: 420px) {
+  .topbar {
+    min-height: 72px;
+  }
+
+  .prototype-label {
+    padding: 7px 9px;
+    font-size: 0.68rem;
+  }
+
+  .hero h1 {
+    font-size: 2.55rem;
+  }
+}

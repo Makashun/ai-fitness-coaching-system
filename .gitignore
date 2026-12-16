@@ -147,3 +147,23 @@ vite.config.ts.timestamp-*
 
 # Turbo Repo
 .turbo
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local data and database dumps
+data/local/
+*.sql.gz
+*.dump
+
+# Local editor and operating system files
+.DS_Store
+Thumbs.db
